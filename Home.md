@@ -1,6 +1,6 @@
 Welcome to the ScenarioQualityChecker wiki!
 
-_Application created using Scrum methodology!_
+_Application developed using Scrum methodology!_
 
 ### Application authors
 * Julia Lamperska
