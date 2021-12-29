@@ -1,0 +1,1 @@
+[Documentation (javadocs) link](https://adriankarolewski.github.io/ScenarioQualityCheckerI8_2_2021/)
