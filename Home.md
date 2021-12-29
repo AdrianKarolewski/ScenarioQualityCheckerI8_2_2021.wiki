@@ -1,6 +1,6 @@
 Welcome to the ScenarioQualityChecker wiki!
 
-### Application authors:
+### Application authors
 * Julia Lamperska
 * Filip Woźny
 * Adrian Karolewski
