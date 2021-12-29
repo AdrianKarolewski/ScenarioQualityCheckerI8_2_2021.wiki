@@ -1,4 +1,4 @@
-## Roles
+### Roles
 * Scrum  Master and Developer - Adrian Karolewski
 * Proxy  Product  Owner and Developer - Paweł Śnioszek
 * Developer - Julia Lamperska
