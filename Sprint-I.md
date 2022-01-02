@@ -6,5 +6,5 @@
 
 ### Retrospective - things to improve
 * Writing more pull request review comments
-* Filip needs to buy new microfon because of poor sound quality
+* Filip needs to buy new microphone because of poor sound quality
 * Creating more branches instead of committing on main branch
